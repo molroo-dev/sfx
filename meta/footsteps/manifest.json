@@ -9,31 +9,31 @@
     "stone": [
       {
         "file": "stone_1.mp3",
-        "source": "sa3 sm-sfx seed 20261206 at 2.096s",
+        "source": "sa3 sm-sfx seed 20261211 at 6.871s",
         "seconds": 0.34,
         "rms": -25.0,
-        "peak": -12.9
+        "peak": -12.2
       },
       {
         "file": "stone_2.mp3",
-        "source": "sa3 sm-sfx seed 20261206 at 0.738s",
+        "source": "sa3 sm-sfx seed 20261211 at 1.863s",
         "seconds": 0.34,
         "rms": -25.0,
-        "peak": -14.7
+        "peak": -10.0
       },
       {
         "file": "stone_3.mp3",
-        "source": "sa3 sm-sfx seed 20261207 at 6.838s",
+        "source": "sa3 sm-sfx seed 20261209 at 2.287s",
         "seconds": 0.34,
         "rms": -25.0,
-        "peak": -13.0
+        "peak": -9.3
       },
       {
         "file": "stone_4.mp3",
-        "source": "sa3 sm-sfx seed 20261205 at 2.741s",
+        "source": "sa3 sm-sfx seed 20261209 at 6.304s",
         "seconds": 0.34,
         "rms": -25.0,
-        "peak": -17.1
+        "peak": -9.0
       }
     ],
     "grass": [

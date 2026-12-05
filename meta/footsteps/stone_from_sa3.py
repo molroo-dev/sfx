@@ -1,4 +1,4 @@
-"""stone_1-4.mp3 (v3): leather dress shoes on stone, cut from Stable Audio 3 Small-SFX takes.
+"""stone_1-4.mp3 (v4): rubber-soled sneakers on smooth pavement, cut from Stable Audio 3 Small-SFX takes.
 
 Generate the takes (H:/tools/stable-audio-3, w8a8 DiT, same-s decoder, 8 steps, cfg 1.0, 10 s, seeds in SEEDS):
   sa3-quiet.bat --prompt PROMPT --dit sm-sfx --decoder same-s --seconds 10 --steps 8 --seed <seed> --out <dir>/steps_<seed>.wav
@@ -9,8 +9,8 @@ import json, os, subprocess, sys, numpy as np
 from scipy.io import wavfile
 from make import SR, TARGET_RMS, PEAK, measure, hp, lp
 
-PROMPT = "Footsteps of leather dress shoes walking slowly on a stone paved street, hard heel then sole, distinct single steps, dry close recording, no music, no voices"
-SEEDS = [20261205, 20261206, 20261207]
+PROMPT = "Footsteps of rubber-soled sneakers walking at a relaxed pace on smooth asphalt pavement, soft short rubber thud with a light scuff, distinct single steps, dry close recording, no heels, no gravel, no music, no voices"
+SEEDS = [20261208, 20261209, 20261210, 20261211]  # v3 (leather shoes): 20261205-07, its own prompt in git history
 HERE = os.path.dirname(os.path.abspath(__file__))
 PRE, LEN = 0.004, 0.34  # s kept before the heel and after it (heel, sole, decay)
 
@@ -21,7 +21,7 @@ def steps(path, seed):
     e = np.convolve(np.abs(hp(x, 300)), np.ones(64) / 64, "same")
     floor = np.median(e)
     onsets, i = [], int(0.3 * SR)
-    while i < len(x) - int(0.5 * SR):  # skip the take's first and last half second
+    while i < len(x) - int(1.0 * SR):  # skip the take's first 0.3 s and last second, where it frays
         if e[i] > 12 * floor:
             onsets.append(i); i += int(0.3 * SR)
         else: i += 1
@@ -33,6 +33,8 @@ def steps(path, seed):
         seg = x[a:a + int(LEN * SR)].copy()
         tail = int(0.08 * SR); seg[-tail:] *= np.linspace(1, 0, tail) ** 2
         seg[: int(PRE * SR)] *= np.linspace(0, 1, int(PRE * SR))
+        late = seg[int(0.2 * SR): int(0.26 * SR)]
+        if 20 * np.log10(np.sqrt(np.mean(late ** 2)) / np.abs(seg).max()) > -45: continue  # hiss or a scuff still going at 0.2 s
         clean = e[o: o + int(LEN * SR)].max() / (np.median(e[o + int(LEN * SR): nxt]) + 1e-9) if nxt - o > (LEN + 0.1) * SR else 0
         out.append((clean, seed, round(o / SR, 3), seg))
     return out
