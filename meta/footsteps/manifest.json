@@ -1,0 +1,160 @@
+{
+  "cue": "footstep",
+  "trigger": "local player's feet, every stride of distance walked (Players.tsx)",
+  "levels": {
+    "rmsTarget": -25.0,
+    "peakMax": -4.0
+  },
+  "materials": {
+    "stone": [
+      {
+        "file": "stone_1.mp3",
+        "seed": 1000,
+        "seconds": 0.191,
+        "rms": -25.0,
+        "peak": -8.5
+      },
+      {
+        "file": "stone_2.mp3",
+        "seed": 1001,
+        "seconds": 0.18,
+        "rms": -25.0,
+        "peak": -8.4
+      },
+      {
+        "file": "stone_3.mp3",
+        "seed": 1002,
+        "seconds": 0.184,
+        "rms": -25.0,
+        "peak": -8.2
+      },
+      {
+        "file": "stone_4.mp3",
+        "seed": 1003,
+        "seconds": 0.171,
+        "rms": -25.0,
+        "peak": -9.4
+      }
+    ],
+    "grass": [
+      {
+        "file": "grass_1.mp3",
+        "seed": 2000,
+        "seconds": 0.419,
+        "rms": -25.0,
+        "peak": -13.7
+      },
+      {
+        "file": "grass_2.mp3",
+        "seed": 2001,
+        "seconds": 0.415,
+        "rms": -25.0,
+        "peak": -12.9
+      },
+      {
+        "file": "grass_3.mp3",
+        "seed": 2002,
+        "seconds": 0.409,
+        "rms": -25.0,
+        "peak": -13.8
+      },
+      {
+        "file": "grass_4.mp3",
+        "seed": 2003,
+        "seconds": 0.41,
+        "rms": -25.0,
+        "peak": -14.1
+      }
+    ],
+    "snow": [
+      {
+        "file": "snow_1.mp3",
+        "seed": 3000,
+        "seconds": 0.254,
+        "rms": -25.0,
+        "peak": -7.5
+      },
+      {
+        "file": "snow_2.mp3",
+        "seed": 3001,
+        "seconds": 0.254,
+        "rms": -25.0,
+        "peak": -9.6
+      },
+      {
+        "file": "snow_3.mp3",
+        "seed": 3002,
+        "seconds": 0.268,
+        "rms": -25.0,
+        "peak": -10.2
+      },
+      {
+        "file": "snow_4.mp3",
+        "seed": 3003,
+        "seconds": 0.271,
+        "rms": -25.0,
+        "peak": -11.3
+      }
+    ],
+    "sand": [
+      {
+        "file": "sand_1.mp3",
+        "seed": 4000,
+        "seconds": 0.436,
+        "rms": -25.0,
+        "peak": -12.0
+      },
+      {
+        "file": "sand_2.mp3",
+        "seed": 4001,
+        "seconds": 0.434,
+        "rms": -25.0,
+        "peak": -10.3
+      },
+      {
+        "file": "sand_3.mp3",
+        "seed": 4002,
+        "seconds": 0.431,
+        "rms": -25.0,
+        "peak": -12.1
+      },
+      {
+        "file": "sand_4.mp3",
+        "seed": 4003,
+        "seconds": 0.437,
+        "rms": -25.0,
+        "peak": -10.0
+      }
+    ],
+    "wood": [
+      {
+        "file": "wood_1.mp3",
+        "seed": 5000,
+        "seconds": 0.338,
+        "rms": -25.0,
+        "peak": -10.9
+      },
+      {
+        "file": "wood_2.mp3",
+        "seed": 5001,
+        "seconds": 0.305,
+        "rms": -25.0,
+        "peak": -9.1
+      },
+      {
+        "file": "wood_3.mp3",
+        "seed": 5002,
+        "seconds": 0.359,
+        "rms": -25.0,
+        "peak": -10.1
+      },
+      {
+        "file": "wood_4.mp3",
+        "seed": 5003,
+        "seconds": 0.255,
+        "rms": -25.0,
+        "peak": -9.6
+      }
+    ]
+  }
+}
