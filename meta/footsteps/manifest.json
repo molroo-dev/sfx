@@ -10,30 +10,30 @@
       {
         "file": "stone_1.mp3",
         "seed": 1000,
-        "seconds": 0.191,
+        "seconds": 0.106,
         "rms": -25.0,
-        "peak": -8.5
+        "peak": -5.5
       },
       {
         "file": "stone_2.mp3",
         "seed": 1001,
-        "seconds": 0.18,
+        "seconds": 0.109,
         "rms": -25.0,
-        "peak": -8.4
+        "peak": -5.4
       },
       {
         "file": "stone_3.mp3",
         "seed": 1002,
-        "seconds": 0.184,
+        "seconds": 0.103,
         "rms": -25.0,
-        "peak": -8.2
+        "peak": -4.5
       },
       {
         "file": "stone_4.mp3",
         "seed": 1003,
-        "seconds": 0.171,
+        "seconds": 0.101,
         "rms": -25.0,
-        "peak": -9.4
+        "peak": -5.7
       }
     ],
     "grass": [

@@ -45,11 +45,12 @@ def step(material, rng):
     out = np.zeros(n)
     noise = lambda: rng.standard_normal(n)
     toe = rng.uniform(0.045, 0.065)
-    if material == "stone":  # hard click with grit, short
-        for at, g in ((0.0, 1.0), (toe, rng.uniform(0.45, 0.6))):
-            hit = bp(noise(), 1500, 6500) * env(n, 0.0008, 0.012) + 0.8 * thump(n, 110, 0.025, rng)
+    if material == "stone":  # 또각: a hard heel tapping stone, a ringing click and a tiny toe tap, no grit
+        for at, g in ((0.0, 1.0), (toe, rng.uniform(0.3, 0.4))):
+            click = hp(noise(), 2500) * env(n, 0.0003, 0.0025)  # the snap of the heel tip
+            ring = modes(n, [2300, 3400, 5100], [0.012, 0.008, 0.005], rng)  # hard heel and slab ringing
+            hit = click + 0.35 * ring * env(n, 0.0003, 0.02) + 0.35 * thump(n, 160, 0.012, rng)
             place(out, hit, at, g)
-        place(out, grains(n, 400, 0.06, rng, 2500, 9000) * 0.6, 0.005, 1)
     elif material == "wood":  # hollow knock off planks
         for at, g in ((0.0, 1.0), (toe, rng.uniform(0.4, 0.55))):
             hit = bp(noise(), 800, 4000) * env(n, 0.001, 0.008) + 0.5 * modes(n, [170, 410, 880], [0.06, 0.035, 0.018], rng) + 0.6 * thump(n, 85, 0.04, rng)
