@@ -1,0 +1,114 @@
+{
+  "cues": {
+    "stroke": "local swimmer (Gamer.tsx, water-sfx.ts stroke): crawl as each hand goes in, tread each slow scull; mojito, coral, cebu",
+    "hull": "local player's Earth dinghy (Earth.tsx, water-sfx.ts setHull): loop, gain and pitch rise with boat speed"
+  },
+  "levels": {
+    "crawl": {
+      "rmsTarget": -25.0,
+      "peakMax": -4.0
+    },
+    "tread": {
+      "rmsTarget": -25.0,
+      "peakMax": -4.0
+    },
+    "hull": {
+      "rmsTarget": -28.0,
+      "peakMax": -5.0
+    }
+  },
+  "takes": {
+    "crawl": {
+      "seconds": 10,
+      "seeds": [
+        20261220,
+        20261221,
+        20261222
+      ],
+      "prompt": "Swimmer doing front crawl freestyle strokes in a calm pool, hands slicing into the water with distinct separate splashes about one second apart, light kicking, close dry recording, no music, no voices, no crowd"
+    },
+    "tread": {
+      "seconds": 10,
+      "seeds": [
+        20261223,
+        20261224
+      ],
+      "prompt": "Person treading water in calm sea, gentle hand sculling and soft slow water swishes and small laps, quiet close recording, no music, no voices"
+    },
+    "hull": {
+      "seconds": 20,
+      "seeds": [
+        20261226
+      ],
+      "prompt": "Small wooden rowing boat gliding over calm sea, steady water rushing and lapping against the wooden hull, gentle continuous bow wash, close recording, no motor, no oars, no music, no voices, no wind"
+    }
+  },
+  "files": {
+    "crawl_1.mp3": {
+      "source": "sa3 sm-sfx seed 20261221 at 4.115s",
+      "standsOut": 33.2,
+      "seconds": 0.85,
+      "rms": -25.0,
+      "peak": -5.6
+    },
+    "crawl_2.mp3": {
+      "source": "sa3 sm-sfx seed 20261222 at 5.715s",
+      "standsOut": 30.2,
+      "seconds": 0.85,
+      "rms": -25.0,
+      "peak": -5.7
+    },
+    "crawl_3.mp3": {
+      "source": "sa3 sm-sfx seed 20261221 at 2.286s",
+      "standsOut": 28.9,
+      "seconds": 0.85,
+      "rms": -25.0,
+      "peak": -6.5
+    },
+    "crawl_4.mp3": {
+      "source": "sa3 sm-sfx seed 20261220 at 0.327s",
+      "standsOut": 28.4,
+      "seconds": 0.85,
+      "rms": -25.0,
+      "peak": -6.9
+    },
+    "tread_1.mp3": {
+      "source": "sa3 sm-sfx seed 20261223 at 8.308s",
+      "standsOut": 14.4,
+      "seconds": 1.0,
+      "rms": -25.0,
+      "peak": -6.5
+    },
+    "tread_2.mp3": {
+      "source": "sa3 sm-sfx seed 20261223 at 0.528s",
+      "standsOut": 11.5,
+      "seconds": 1.0,
+      "rms": -25.0,
+      "peak": -9.7
+    },
+    "tread_3.mp3": {
+      "source": "sa3 sm-sfx seed 20261224 at 4.295s",
+      "standsOut": 10.8,
+      "seconds": 1.0,
+      "rms": -25.0,
+      "peak": -10.2
+    },
+    "tread_4.mp3": {
+      "source": "sa3 sm-sfx seed 20261224 at 8.107s",
+      "standsOut": 10.6,
+      "seconds": 1.0,
+      "rms": -25.0,
+      "peak": -6.5
+    },
+    "hull_loop.mp3": {
+      "source": "sa3 sm-sfx seed 20261226 from 8.2s",
+      "seconds": 8.4,
+      "loop": {
+        "start": 0.2,
+        "end": 8.2
+      },
+      "rms": -28.0,
+      "peak": -10.3
+    }
+  }
+}
