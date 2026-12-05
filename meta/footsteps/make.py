@@ -1,6 +1,7 @@
 """Footstep one-shots for meta (world.molroo.com), synthesised from noise and damped modes.
 
 python make.py  ->  <material>_<n>.mp3 + manifest.json beside this file (needs numpy, scipy, ffmpeg).
+Stone is not made here: stone_from_sa3.py cuts it from Stable Audio 3 takes.
 Each material: a heel strike and a softer toe/roll ~50 ms later, layered from the parts below.
 Levels: foley target -25 dBFS RMS (66 Hz high-passed, active part only), sample peak <= -4 dBFS.
 """
@@ -45,13 +46,7 @@ def step(material, rng):
     out = np.zeros(n)
     noise = lambda: rng.standard_normal(n)
     toe = rng.uniform(0.045, 0.065)
-    if material == "stone":  # 또각: a hard heel tapping stone, a ringing click and a tiny toe tap, no grit
-        for at, g in ((0.0, 1.0), (toe, rng.uniform(0.3, 0.4))):
-            click = hp(noise(), 2500) * env(n, 0.0003, 0.0025)  # the snap of the heel tip
-            ring = modes(n, [2300, 3400, 5100], [0.012, 0.008, 0.005], rng)  # hard heel and slab ringing
-            hit = click + 0.35 * ring * env(n, 0.0003, 0.02) + 0.35 * thump(n, 160, 0.012, rng)
-            place(out, hit, at, g)
-    elif material == "wood":  # hollow knock off planks
+    if material == "wood":  # hollow knock off planks
         for at, g in ((0.0, 1.0), (toe, rng.uniform(0.4, 0.55))):
             hit = bp(noise(), 800, 4000) * env(n, 0.001, 0.008) + 0.5 * modes(n, [170, 410, 880], [0.06, 0.035, 0.018], rng) + 0.6 * thump(n, 85, 0.04, rng)
             place(out, hit, at, g)
@@ -82,24 +77,26 @@ def measure(x):
     active = rms[rms > rms.max() * 0.1]  # -20 dB under the loudest 10 ms
     return 20 * np.log10(np.sqrt(np.mean(active ** 2))), 20 * np.log10(np.abs(x).max())
 
-manifest = {"cue": "footstep", "trigger": "local player's feet, every stride of distance walked (Players.tsx)", "levels": {"rmsTarget": TARGET_RMS, "peakMax": PEAK}, "materials": {}}
-for m_i, material in enumerate(["stone", "grass", "snow", "sand", "wood"]):
-    files = []
-    for v in range(VARIANTS):
-        seed = 1000 * (m_i + 1) + v
-        x = step(material, np.random.default_rng(seed))
-        rms, peak = measure(x)
-        x *= 10 ** ((TARGET_RMS - rms) / 20)
-        rms, peak = measure(x)
-        if peak > PEAK:
-            x *= 10 ** ((PEAK - peak) / 20)
+if __name__ == "__main__":
+    manifest = json.load(open(os.path.join(HERE, "manifest.json")))  # stone is cut from recordings by stone_from_sa3.py
+    for m_i, material in enumerate(["stone", "grass", "snow", "sand", "wood"]):
+        if material == "stone": continue  # seeds keep their old numbers
+        files = []
+        for v in range(VARIANTS):
+            seed = 1000 * (m_i + 1) + v
+            x = step(material, np.random.default_rng(seed))
             rms, peak = measure(x)
-        name = f"{material}_{v + 1}"
-        wav = os.path.join(HERE, name + ".wav")
-        wavfile.write(wav, SR, (x * 32767).astype(np.int16))
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-ac", "1", "-b:a", "96k", os.path.join(HERE, name + ".mp3")], check=True)
-        os.remove(wav)
-        files.append({"file": name + ".mp3", "seed": seed, "seconds": round(len(x) / SR, 3), "rms": round(rms, 1), "peak": round(peak, 1)})
-    manifest["materials"][material] = files
-json.dump(manifest, open(os.path.join(HERE, "manifest.json"), "w"), indent=2)
-print(json.dumps(manifest["materials"], indent=1))
+            x *= 10 ** ((TARGET_RMS - rms) / 20)
+            rms, peak = measure(x)
+            if peak > PEAK:
+                x *= 10 ** ((PEAK - peak) / 20)
+                rms, peak = measure(x)
+            name = f"{material}_{v + 1}"
+            wav = os.path.join(HERE, name + ".wav")
+            wavfile.write(wav, SR, (x * 32767).astype(np.int16))
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav, "-ac", "1", "-b:a", "96k", os.path.join(HERE, name + ".mp3")], check=True)
+            os.remove(wav)
+            files.append({"file": name + ".mp3", "seed": seed, "seconds": round(len(x) / SR, 3), "rms": round(rms, 1), "peak": round(peak, 1)})
+        manifest["materials"][material] = files
+    json.dump(manifest, open(os.path.join(HERE, "manifest.json"), "w"), indent=2)
+    print(json.dumps(manifest["materials"], indent=1))
