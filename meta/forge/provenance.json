@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "files": {
+    "hit_good.mp3": {
+      "sha256": "a9f88761af98577423a3aaf166e0c94d82d2906d0987b5039150d0480eda0e96",
+      "bytes": 5339,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "record": "assets/audio/meta-forge-sfx/v001/README.md",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180",
+        "tool": "Stable Audio 3 Small-SFX",
+        "prompt": "assets/audio/meta-forge-sfx/v001/README.md"
+      }
+    },
+    "hit_miss.mp3": {
+      "sha256": "aef813007137dc5eea1edf3b5920f05917e43215de608e9667071b24b854443c",
+      "bytes": 4186,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "record": "assets/audio/meta-forge-sfx/v001/README.md",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180",
+        "tool": "Stable Audio 3 Small-SFX",
+        "prompt": "assets/audio/meta-forge-sfx/v001/README.md"
+      }
+    },
+    "hit_perfect.mp3": {
+      "sha256": "2f558125fb33c7d44c10f923e2d21b62b1a558620d300e3956889132721f55f8",
+      "bytes": 9589,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "record": "assets/audio/meta-forge-sfx/v001/README.md",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180",
+        "tool": "Stable Audio 3 Small-SFX",
+        "prompt": "assets/audio/meta-forge-sfx/v001/README.md"
+      }
+    },
+    "legendary.mp3": {
+      "sha256": "e434ce471710f180eeae3cf6ca865eb7b4c5e783eb1efd59e91adac836546cc3",
+      "bytes": 31816,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "record": "assets/audio/meta-forge-sfx/v001/README.md",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180",
+        "tool": "Stable Audio 3 Small-SFX",
+        "prompt": "assets/audio/meta-forge-sfx/v001/README.md"
+      }
+    },
+    "quench.mp3": {
+      "sha256": "100d4792aa0ba4b5ddb015b36a13209867dae8c00f221cd0ab40760fe2d79744",
+      "bytes": 24137,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "record": "assets/audio/meta-forge-sfx/v001/README.md",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180",
+        "tool": "Stable Audio 3 Small-SFX",
+        "prompt": "assets/audio/meta-forge-sfx/v001/README.md"
+      }
+    },
+    "reveal.mp3": {
+      "sha256": "0edc8415ed5c78edd46a7fd1d2b5248055f1a5f47158dbfb597370bc0b2bbd02",
+      "bytes": 18382,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "record": "assets/audio/meta-forge-sfx/v001/README.md",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180",
+        "tool": "Stable Audio 3 Small-SFX",
+        "prompt": "assets/audio/meta-forge-sfx/v001/README.md"
+      }
+    }
+  }
+}
