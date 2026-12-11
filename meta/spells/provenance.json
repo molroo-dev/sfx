@@ -1,0 +1,357 @@
+{
+  "version": 1,
+  "files": {
+    "acid-mire.mp3": {
+      "sha256": "5ffa4ae36944f5bb2304a64b4fe3174cf38fbdf46f05b4a0b06b4adaa7d26fb6",
+      "bytes": 6330,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "aether-ring.mp3": {
+      "sha256": "98866764a1ac9413d6dc544875fed8743746271cda624ef33b27a242f0aca543",
+      "bytes": 10896,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "amethyst-burst.mp3": {
+      "sha256": "b5d42e8b1a514aaaaa828aa19c489db50082d2748b70aabac37cc112b36fb03d",
+      "bytes": 9409,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "arbor-bloom.mp3": {
+      "sha256": "d171ba204b7749b1741c90c904f1c1a69571da770f6a5768bcea018effd50680",
+      "bytes": 8470,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "arcane-beam.mp3": {
+      "sha256": "5721e939355334777d38f0879044bd53048ae7535a28703b79d424d5ea530137",
+      "bytes": 8751,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "astral-void.mp3": {
+      "sha256": "ea826b3ca6c46bcb48c507419a75e153917e34df3e0fde1d0ebcdd4450e26290",
+      "bytes": 9987,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "baleful-cascade.mp3": {
+      "sha256": "ad1b1143d7e018aea3315ef0886bd3b73724b793c4f0c2b915b8db34766cdc13",
+      "bytes": 7217,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "binding-chains.mp3": {
+      "sha256": "88b67ff3464b1a364d4bc68285613eda44d580ec277068dd8f68d460334bb7b9",
+      "bytes": 9712,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "celestial-rend.mp3": {
+      "sha256": "49cd3b03bb86abe3178de5d855dfaf7293d3d0b1dbc00df63a2296c7131811ec",
+      "bytes": 3853,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "corrupted-shard.mp3": {
+      "sha256": "13c19623e3a624bcfb526cbc9adf55b3e3654b2e75afda4a503e3da2be5d94ae",
+      "bytes": 9512,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "crimson-ward.mp3": {
+      "sha256": "4a0943a3d04216be9acc60b968a783d84492eee770f1fbceb4850639b43649eb",
+      "bytes": 6694,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "earth-shatter.mp3": {
+      "sha256": "97f29eb0917441a222757e5367e397e8ee8ee9f2a146c211e4a6222f69dc07e5",
+      "bytes": 8833,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "fire-portal.mp3": {
+      "sha256": "b183a6eb8dcbd51c8c681122b6e0168da36e77bf1c2565b3a6787a9765bd1737",
+      "bytes": 4895,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "frost-lance.mp3": {
+      "sha256": "cb77d5af64bebf5b094bd178308d051fe1a75e45f9de919af1780c145050af8a",
+      "bytes": 6721,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "glacial-prison.mp3": {
+      "sha256": "ad13cb435893fb269d65f9ee5be92781031c7c0822b898f09d98e877bf073c68",
+      "bytes": 5209,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "glacier-crown.mp3": {
+      "sha256": "a83a71b3f85b30f3b6dae4d1461614b038c6e7e9ed4de5744072c5b7d706f46f",
+      "bytes": 4530,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "ink-tide.mp3": {
+      "sha256": "c0d10fcef1eaba7dff67b1bd21b4fe11c3497d38607c82aa7994e1334e819215",
+      "bytes": 7738,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "kraken.mp3": {
+      "sha256": "a46708095c913cc10fa4cf9a0e8e7c661ea5e35077b226670730320f86193997",
+      "bytes": 4974,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "meteor.mp3": {
+      "sha256": "8b2c0ab1105f5cc747bd92657d225a18cd84e5773e63bdfe061729efcfe1a8ad",
+      "bytes": 9615,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "monolith-rift.mp3": {
+      "sha256": "7464e712a62e88a9e8fdd0b0c9fc31ed9929c0c24ef0fe2c20ecc0fb8dbde9cf",
+      "bytes": 5910,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "pyre.mp3": {
+      "sha256": "a3c2be2e7f4ac8e5b903a6ca1589ae7d5b32d38ce118b6053d533c7bd1dc0bb6",
+      "bytes": 7474,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "radiant-lance.mp3": {
+      "sha256": "b6ac1f306d5b83962aa93ceb630e57453a1a5c6a510a094554ed28ecf6579f59",
+      "bytes": 2651,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "shadow-snare.mp3": {
+      "sha256": "f04486bee53ba1412e8a6d7b6abcfefddb31de82d3ff3dd4716edd2691d42911",
+      "bytes": 4922,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "shard-storm.mp3": {
+      "sha256": "4f6396cabf9955192fa9b9c730b5548b5c695bcff92e38e4aec56538f51f823c",
+      "bytes": 10480,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "shimmering-flux.mp3": {
+      "sha256": "17bdc932a55f6534e3ef8eb3a5a344e1a3847ff8ff04fbab69c246dfdb38d286",
+      "bytes": 8968,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "storm-sphere.mp3": {
+      "sha256": "cb14b77ec5066bbdc2bfad6c132c1254b41f60f39a30f88e1b108946ba432b01",
+      "bytes": 11494,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "thunder-strike.mp3": {
+      "sha256": "81253270cd489243c7299060b87bd51acb11748b35f9c38f5ddc1fceabff482d",
+      "bytes": 10001,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "toxic-shield.mp3": {
+      "sha256": "61ea55a842827c27cbe3bc6e4130d4becb707a6f9208c87a394eaab3c5c49b76",
+      "bytes": 3120,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "venom-surge.mp3": {
+      "sha256": "43a7cd9b2be5f8a50aef96f1978f7cbac5b0c6c6fe64a7021be4333eb2169f3c",
+      "bytes": 6592,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "verdant-portal.mp3": {
+      "sha256": "ec4cc164ceb00b816345ac31817056487777fa662ddef852ed7af1a5a7d6d2b5",
+      "bytes": 7530,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "void-slash.mp3": {
+      "sha256": "bf814d7cc79d2532471a287fa28599a855269e6297cd10950916483a3af70f22",
+      "bytes": 5705,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    },
+    "wildroot-reliquary.mp3": {
+      "sha256": "32cd00ba2acbeb8e7623e450c3ada3b4b7e70e612218e9a9060237579696b82f",
+      "bytes": 9671,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-spell-sfx/v001",
+        "commit": "849de1b859d182bae2ad62cde6926444d8e10414"
+      }
+    }
+  }
+}

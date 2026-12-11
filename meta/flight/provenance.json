@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "files": {
+    "wind_loop.mp3": {
+      "sha256": "08b54b6a9737f727ff32c051d0a855afec64d3e9d73171946981be50e6b2c35d",
+      "bytes": 62513,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-hunt-sfx/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    }
+  }
+}

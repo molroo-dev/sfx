@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "files": {
+    "cannon_fire.mp3": {
+      "sha256": "3d86f33699454b6da12f2ec0b2b64d10c4ca40e8401c552a53b68a29222ba45d",
+      "bytes": 33772,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-naval-sfx/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "cannon_hit.mp3": {
+      "sha256": "36589197d001c62d45bfbdecbf8e3f5208a717a45460860bf2767b0bb939b4a7",
+      "bytes": 41162,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-naval-sfx/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "files": {
+    "monster_attack.mp3": {
+      "sha256": "013ae7ed6cda1011f1892623fac27053e1714a27212968c1c1856e364b8abac2",
+      "bytes": 13548,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-hunt-sfx/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "monster_hit.mp3": {
+      "sha256": "41e630b8d579f18a9d3441732d943bd422ca8fb26c5a80fec0b6789f7a112d68",
+      "bytes": 10502,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-hunt-sfx/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "potion.mp3": {
+      "sha256": "29a473cce5401026c955dc05a85f64821d485abbe558cd814a3537ed80d2ec61",
+      "bytes": 35215,
+      "license": "LicenseRef-Stability-AI-Community",
+      "source": {
+        "kind": "generated",
+        "tool": "Stable Audio",
+        "record": "assets/audio/meta-hunt-sfx/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    }
+  }
+}
