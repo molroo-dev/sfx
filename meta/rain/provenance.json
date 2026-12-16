@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "files": {
+    "rain_loop.mp3": {
+      "sha256": "fc8b5a7c462150283f8857b62e989fc2073498c60a6f860e6206dcdc62400b0f",
+      "bytes": 304633,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/audio/meta-rain-ambience/v001/README.md",
+        "commit": "4b028ee40c355a81f826999f7e0a604dfcb2d828"
+      }
+    }
+  }
+}
