@@ -130,30 +130,30 @@
       {
         "file": "wood_1.mp3",
         "seed": 5000,
-        "seconds": 0.338,
+        "seconds": 0.185,
         "rms": -25.0,
-        "peak": -10.9
+        "peak": -8.5
       },
       {
         "file": "wood_2.mp3",
         "seed": 5001,
-        "seconds": 0.305,
+        "seconds": 0.195,
         "rms": -25.0,
-        "peak": -9.1
+        "peak": -8.2
       },
       {
         "file": "wood_3.mp3",
         "seed": 5002,
-        "seconds": 0.359,
+        "seconds": 0.196,
         "rms": -25.0,
-        "peak": -10.1
+        "peak": -9.1
       },
       {
         "file": "wood_4.mp3",
         "seed": 5003,
-        "seconds": 0.255,
+        "seconds": 0.197,
         "rms": -25.0,
-        "peak": -9.6
+        "peak": -10.6
       }
     ]
   }

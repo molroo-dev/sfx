@@ -14,6 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 VARIANTS = 4
 TARGET_RMS, PEAK = -25.0, -4.0
 SNOW_THUD, SAND_THUD = 2.6, 2.0  # weight of the untuned press against the crunch / hiss
+WOOD_THUD, WOOD_DECAYS = 1.0, [0.03, 0.022, 0.012]  # v1 rang: 85 Hz sine thump, plank modes 0.06 / 0.035 / 0.018 s
 
 def bp(x, lo, hi, order=2):
     return sosfilt(butter(order, [lo, hi], "bandpass", fs=SR, output="sos"), x)
@@ -24,10 +25,6 @@ def hp(x, f, order=2):
 def env(n, attack, decay):  # seconds; exponential decay after a short linear attack
     t = np.arange(n) / SR
     return np.minimum(1, t / max(attack, 1e-4)) * np.exp(-np.maximum(0, t - attack) / decay)
-def thump(n, f, decay, rng):
-    t = np.arange(n) / SR
-    f = f * rng.uniform(0.9, 1.1)
-    return np.sin(2 * np.pi * f * t * (1 - 0.3 * t)) * env(n, 0.002, decay)
 def grains(n, rate, span, rng, lo, hi):  # crackle: sparse impulses inside `span` s, filtered
     x = np.zeros(n)
     k = int(rate * span)
@@ -47,9 +44,10 @@ def step(material, rng):
     out = np.zeros(n)
     noise = lambda: rng.standard_normal(n)
     toe = rng.uniform(0.045, 0.065)
-    if material == "wood":  # hollow knock off planks
+    if material == "wood":  # v2: hollow knock off planks, untuned press, plank modes damped sooner
+        thud = hp(lp(noise(), 500, 4), 80) * env(n, 0.002, 0.015)
         for at, g in ((0.0, 1.0), (toe, rng.uniform(0.4, 0.55))):
-            hit = bp(noise(), 800, 4000) * env(n, 0.001, 0.008) + 0.5 * modes(n, [170, 410, 880], [0.06, 0.035, 0.018], rng) + 0.6 * thump(n, 85, 0.04, rng)
+            hit = bp(noise(), 800, 4000) * env(n, 0.001, 0.008) + 0.5 * modes(n, [170, 410, 880], WOOD_DECAYS, rng) + WOOD_THUD * thud
             place(out, hit, at, g)
     elif material == "grass":  # v2: untuned soft press + blade swish, no sine boom
         thud = hp(lp(noise(), 450, 4), 80) * env(n, 0.003, 0.022)  # noise thud: weight without a pitch to ring
