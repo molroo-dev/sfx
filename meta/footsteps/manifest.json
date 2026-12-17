@@ -70,60 +70,60 @@
       {
         "file": "snow_1.mp3",
         "seed": 3000,
-        "seconds": 0.254,
+        "seconds": 0.237,
         "rms": -25.0,
-        "peak": -7.5
+        "peak": -9.3
       },
       {
         "file": "snow_2.mp3",
         "seed": 3001,
-        "seconds": 0.254,
+        "seconds": 0.241,
         "rms": -25.0,
         "peak": -9.6
       },
       {
         "file": "snow_3.mp3",
         "seed": 3002,
-        "seconds": 0.268,
+        "seconds": 0.244,
         "rms": -25.0,
-        "peak": -10.2
+        "peak": -9.0
       },
       {
         "file": "snow_4.mp3",
         "seed": 3003,
-        "seconds": 0.271,
+        "seconds": 0.23,
         "rms": -25.0,
-        "peak": -11.3
+        "peak": -9.8
       }
     ],
     "sand": [
       {
         "file": "sand_1.mp3",
         "seed": 4000,
-        "seconds": 0.436,
+        "seconds": 0.396,
         "rms": -25.0,
-        "peak": -12.0
+        "peak": -12.7
       },
       {
         "file": "sand_2.mp3",
         "seed": 4001,
-        "seconds": 0.434,
+        "seconds": 0.385,
         "rms": -25.0,
-        "peak": -10.3
+        "peak": -11.8
       },
       {
         "file": "sand_3.mp3",
         "seed": 4002,
-        "seconds": 0.431,
+        "seconds": 0.393,
         "rms": -25.0,
-        "peak": -12.1
+        "peak": -11.6
       },
       {
         "file": "sand_4.mp3",
         "seed": 4003,
-        "seconds": 0.437,
+        "seconds": 0.368,
         "rms": -25.0,
-        "peak": -10.0
+        "peak": -10.7
       }
     ],
     "wood": [

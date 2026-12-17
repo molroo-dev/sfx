@@ -13,6 +13,7 @@ SR = 44100
 HERE = os.path.dirname(os.path.abspath(__file__))
 VARIANTS = 4
 TARGET_RMS, PEAK = -25.0, -4.0
+SNOW_THUD, SAND_THUD = 2.6, 2.0  # weight of the untuned press against the crunch / hiss
 
 def bp(x, lo, hi, order=2):
     return sosfilt(butter(order, [lo, hi], "bandpass", fs=SR, output="sos"), x)
@@ -57,15 +58,18 @@ def step(material, rng):
             swish = bp(noise(), 1000, 6500) * env(n, 0.012, 0.04) * (0.6 + 0.4 * np.abs(lp(noise(), 60)) * 4)
             place(out, swish, at + rng.uniform(0, 0.008), 0.5 * g)
             place(out, grains(n, 350, 0.1, rng, 2500, 10000), at + 0.005, 0.6 * g)
-    elif material == "snow":  # packed crunch: dense crackle, squeaky top
-        place(out, thump(n, 70, 0.04, rng), 0, 0.6)
-        crunch = grains(n, 2500, 0.18, rng, 900, 7000) * env(n, 0.015, 0.09)
-        place(out, crunch, 0, 1.6)
-        place(out, bp(noise(), 1200, 3500) * env(n, 0.01, 0.05), 0.005, 0.15)
-    elif material == "sand":  # muffled shove and a fine hiss of grains
-        place(out, thump(n, 65, 0.05, rng), 0, 0.7)
-        place(out, lp(noise(), 1400) * env(n, 0.02, 0.08), 0, 0.5)
-        place(out, grains(n, 1500, 0.14, rng, 4000, 12000) * env(n, 0.01, 0.1), 0.01, 0.6)
+    elif material == "snow":  # v2: untuned press + packed crunch at heel and toe, no sine boom
+        thud = hp(lp(noise(), 400, 4), 80) * env(n, 0.003, 0.018)
+        for at, g in ((0.0, 1.0), (toe, rng.uniform(0.45, 0.6))):
+            place(out, thud, at, SNOW_THUD * g)
+            place(out, grains(n, 2500, 0.12, rng, 900, 7000) * env(n, 0.012, 0.07), at, 1.6 * g)
+            place(out, bp(noise(), 1200, 3500) * env(n, 0.01, 0.04), at + 0.005, 0.15 * g)
+    elif material == "sand":  # v2: untuned muffled shove + fine grain hiss at heel and toe
+        thud = hp(lp(noise(), 350, 4), 70) * env(n, 0.004, 0.028)
+        for at, g in ((0.0, 1.0), (toe, rng.uniform(0.45, 0.6))):
+            place(out, thud, at, SAND_THUD * g)
+            place(out, bp(noise(), 300, 1400) * env(n, 0.015, 0.06), at, 0.5 * g)
+            place(out, grains(n, 1500, 0.1, rng, 4000, 12000) * env(n, 0.01, 0.07), at + 0.01, 0.6 * g)
     fade = int(0.03 * SR)
     out[-fade:] *= np.linspace(1, 0, fade)
     # trim the silent tail
