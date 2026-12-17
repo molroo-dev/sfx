@@ -40,30 +40,30 @@
       {
         "file": "grass_1.mp3",
         "seed": 2000,
-        "seconds": 0.419,
+        "seconds": 0.292,
         "rms": -25.0,
-        "peak": -13.7
+        "peak": -9.7
       },
       {
         "file": "grass_2.mp3",
         "seed": 2001,
-        "seconds": 0.415,
+        "seconds": 0.296,
         "rms": -25.0,
-        "peak": -12.9
+        "peak": -9.2
       },
       {
         "file": "grass_3.mp3",
         "seed": 2002,
-        "seconds": 0.409,
+        "seconds": 0.316,
         "rms": -25.0,
-        "peak": -13.8
+        "peak": -10.9
       },
       {
         "file": "grass_4.mp3",
         "seed": 2003,
-        "seconds": 0.41,
+        "seconds": 0.302,
         "rms": -25.0,
-        "peak": -14.1
+        "peak": -11.2
       }
     ],
     "snow": [

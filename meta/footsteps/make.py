@@ -50,11 +50,13 @@ def step(material, rng):
         for at, g in ((0.0, 1.0), (toe, rng.uniform(0.4, 0.55))):
             hit = bp(noise(), 800, 4000) * env(n, 0.001, 0.008) + 0.5 * modes(n, [170, 410, 880], [0.06, 0.035, 0.018], rng) + 0.6 * thump(n, 85, 0.04, rng)
             place(out, hit, at, g)
-    elif material == "grass":  # soft thud and a rustle of blades
-        place(out, thump(n, 75, 0.05, rng), 0, 0.9)
-        rustle = bp(noise(), 2500, 9000) * env(n, 0.02, 0.07) * (0.6 + 0.4 * np.abs(lp(noise(), 60)) * 4)
-        place(out, rustle, rng.uniform(0, 0.01), 0.35)
-        place(out, grains(n, 300, 0.15, rng, 3000, 10000), 0.01, 0.5)
+    elif material == "grass":  # v2: untuned soft press + blade swish, no sine boom
+        thud = hp(lp(noise(), 450, 4), 80) * env(n, 0.003, 0.022)  # noise thud: weight without a pitch to ring
+        for at, g in ((0.0, 1.0), (toe, rng.uniform(0.45, 0.6))):
+            place(out, thud, at, 2.2 * g)
+            swish = bp(noise(), 1000, 6500) * env(n, 0.012, 0.04) * (0.6 + 0.4 * np.abs(lp(noise(), 60)) * 4)
+            place(out, swish, at + rng.uniform(0, 0.008), 0.5 * g)
+            place(out, grains(n, 350, 0.1, rng, 2500, 10000), at + 0.005, 0.6 * g)
     elif material == "snow":  # packed crunch: dense crackle, squeaky top
         place(out, thump(n, 70, 0.04, rng), 0, 0.6)
         crunch = grains(n, 2500, 0.18, rng, 900, 7000) * env(n, 0.015, 0.09)
